@@ -1,96 +1,75 @@
 {
-  "generated": "2026-10-28T14:25:04.879262",
+  "generated": "2026-11-06T13:42:34.122618",
   "items": [
     {
-      "id": "2026-Week-44-1",
-      "title": "The Learning Pyramid Meets AI",
-      "url": "https://tawnyameans.substack.com/p/the-learning-pyramid-meets-ai",
+      "id": "2026-Week-45-1",
+      "title": "What AI Personalization Should Respond To",
+      "url": "https://tawnyameans.substack.com/p/what-ai-personalization-should-respond",
+      "category": "1 — Practical Teaching",
+      "description": "Tawnya Means (priority author, 'brilliant' reactions) continues her Learning Myths in AI series with a practical guide on what AI should actually adapt — when to help vs. when to hold back — directly usable for designing AI-integrated pedagogy at UU."
+    },
+    {
+      "id": "2026-Week-45-2",
+      "title": "Beyond Click-Next: When, How & Why to Build Learning Games with AI",
+      "url": "https://drphilippahardman.substack.com/p/beyond-click-next-when-how-and-why",
+      "category": "1 — Practical Teaching",
+      "description": "Philippa Hardman (priority author, frequent 'read again' reactions) on using AI for game-based learning design — a concrete Monday-morning approach usable for Femke's faculty engagement workshops."
+    },
+    {
+      "id": "2026-Week-45-3",
+      "title": "Faculty Adoption of Generative AI in Teaching and the Role of Institutional Support: Evidence from the 2024 Ithaka S+R U.S. Instructor Survey",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/00221546.2026.2753637?af=R",
+      "category": "2 — Policy & Institutional Adoption",
+      "description": "Journal of Higher Education, Ithaka S+R survey data on what actually predicts faculty GenAI adoption — institutional support as the key variable — directly relevant for designing UU's support structures as AI Lead."
+    },
+    {
+      "id": "2026-Week-45-4",
+      "title": "When AI Anxiety Coexists With Capability: ICT Self-Efficacy and Institutional Support in Preservice Teacher Education",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejed.70926?af=R",
+      "category": "2 — Policy & Institutional Adoption",
+      "description": "Empirical study on AI anxiety among capable teachers — the finding that anxiety and capability coexist is directly relevant for designing staff support at UU, where resistance often comes from people who could use AI well but don't feel safe doing so."
+    },
+    {
+      "id": "2026-Week-45-5",
+      "title": "We Raise you $100,000, Matt...",
+      "url": "https://hollisrobbinsanecdotal.substack.com/p/we-raise-you-100000-matt",
+      "category": "2 — Policy & Institutional Adoption",
+      "description": "A provocation from a university president on the credentialing crisis — if no public university can vouch for AI-era graduates, what exactly are they certifying? Directly relevant to Femke's argument that the degree needs rethinking."
+    },
+    {
+      "id": "2026-Week-45-6",
+      "title": "You're Being Augmented by AI. Badly.",
+      "url": "https://hybridhorizons.substack.com/p/youre-being-augmented-by-ai-badly",
+      "category": "4 — Curriculum Design & Transformation",
+      "description": "Argues that speeding up old tasks is the least AI can do — the real prize is becoming better at getting better (meta-learning), which is the frame Femke needs for curriculum transformation conversations with faculty."
+    },
+    {
+      "id": "2026-Week-45-7",
+      "title": "Artificial Intelligence-Supported Adaptive Flipped Learning and Changes in Autonomy, Competence, Relatedness and Novelty in Higher Education: A Quasi-Experimental Study",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejed.70923?af=R",
       "category": "5 — Student Learning & Outcomes",
-      "description": "Tawnya Means (frequently starred by Femke) launches a new series debunking learning myths in the AI era; Part 1 examines why activity labels tell us too little about actual learning — directly relevant to evidence-based curriculum design and Literacy Board arguments."
+      "description": "Quasi-experimental HE study measuring how AI-supported adaptive flipped learning affects autonomy, competence, relatedness, and novelty — the SDT framework gives evaluable terms for Femke to propose to faculty skeptics. Note: likely requires VPN."
     },
     {
-      "id": "2026-Week-44-2",
-      "title": "What AI Is Teaching Me About How Organizations Actually Work",
-      "url": "https://thepatrickdempsey.substack.com/p/what-ai-is-teaching-me-about-how",
-      "category": "2 — Policy & Institutional Adoption",
-      "description": "Patrick Dempsey (frequently starred by Femke) uses AI adoption as a lens into how organisations actually function vs. how they say they do — directly relevant to Femke's change-leadership role navigating UU's institutional reality."
-    },
-    {
-      "id": "2026-Week-44-3",
-      "title": "The AI Task Force Inventory Is Updated (Seven New Reports, and Some Second Thoughts on Detectors)",
-      "url": "https://kylesaunders.substack.com/p/the-ai-task-force-inventory-is-updated",
-      "category": "2 — Policy & Institutional Adoption",
-      "description": "Now 106 institutional AI reports at 81 universities — the most comprehensive cross-institutional policy benchmarking resource available; also reflects on what most reports leave to individual instructors, which is the gap Femke's AI Lead role needs to fill."
-    },
-    {
-      "id": "2026-Week-44-4",
-      "title": "Your AI policy has a hole in it. A sophomore will find it by week two",
-      "url": "https://howtoteachwithai.substack.com/p/your-ai-policy-has-a-hole-in-it-a",
-      "category": "2 — Policy & Institutional Adoption",
-      "description": "Practical board exercise (40 min, any AI tool) where students stress-test a syllabus AI policy — immediately usable format for faculty workshops and for demonstrating policy gaps to the Literacy Board."
-    },
-    {
-      "id": "2026-Week-44-5",
-      "title": "Teaching AI and higher education",
-      "url": "https://aiandacademia.substack.com/p/teaching-ai-and-higher-education",
-      "category": "1 — Practical Teaching Methods",
-      "description": "Live update from a graduate seminar on AI and higher education — concrete pedagogical choices from a practitioner actively running the course; useful case study for UU's own course development."
-    },
-    {
-      "id": "2026-Week-44-6",
-      "title": "What Universities Must Preserve When Agents Deliver",
-      "url": "https://amardashehu.substack.com/p/what-universities-must-preserve-when",
+      "id": "2026-Week-45-8",
+      "title": "AI Should Do the Laundry So We Can Make Art. Whose Laundry?",
+      "url": "https://hybridhorizons.substack.com/p/ai-should-do-the-laundry-so-we-can",
       "category": "7 — Critical Perspectives & Ethics",
-      "description": "Uses AlphaFold and AI agents to ask what intellectual struggle universities must protect when agents deliver results — strong conceptual framing for Femke's talks on the 'Machines generate. Minds evaluate.' vision."
+      "description": "Equity critique of the 'AI frees us for higher work' narrative — asking whose cognitive labour is actually freed surfaces a question Femke will face in faculty conversations about who AI serves at UU."
     },
     {
-      "id": "2026-Week-44-7",
-      "title": "Tests Show AI *Can* Design Like an Expert Instructional Designer, So What Next?",
-      "url": "https://drphilippahardman.substack.com/p/tests-show-ai-can-design-like-an",
-      "category": "4 — Curriculum Design & Transformation",
-      "description": "New empirical tests show AI matching expert instructional design quality — honest framing for staff conversations about role redefinition and useful for WP4 AI tool governance decisions."
-    },
-    {
-      "id": "2026-Week-44-8",
-      "title": "Leveraging GenAI models for curriculum analytics: A human-centred approach for curriculum mapping in higher education",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26001517?dgcid=rss_sd_all",
-      "category": "4 — Curriculum Design & Transformation",
-      "description": "Empirical study using GenAI for human-centred curriculum mapping in higher ed (Jayalath et al.) — concrete WP4 tool case with outcome data. Note: journal likely requires VPN access."
-    },
-    {
-      "id": "2026-Week-44-9",
-      "title": "What Is Teaching Without Knowledge?",
-      "url": "https://hollisrobbinsanecdotal.substack.com/p/what-is-teaching-without-knowledge",
-      "category": "7 — Critical Perspectives & Ethics",
-      "description": "Philosophical challenge to AI-era teaching: what does a teacher's role mean when knowledge can be retrieved on demand? Strong framing material for Femke's vision presentations to the rector and vice-deans."
-    },
-    {
-      "id": "2026-Week-44-10",
-      "title": "Being a Teacher in a Digital World: Deepening the Relationships Among Teachers' AI-TPACK, AI Literacy, and AI Acceptance Levels",
-      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejed.70912?af=R",
-      "category": "4 — Curriculum Design & Transformation",
-      "description": "European empirical study linking teacher AI-TPACK, literacy, and acceptance — directly relevant to WP3 staff development design; good evidence base for the Literacy Board agenda. Note: likely VPN required."
-    },
-    {
-      "id": "2026-Week-44-11",
-      "title": "Another year here...",
-      "url": "https://aiedusimplified.substack.com/p/another-year-here",
-      "category": "1 — Practical Teaching Methods",
-      "description": "Three-year anniversary reflection on the AI+Education field told as an interview — lightweight but useful field-state orientation and for tracking how the conversation has shifted since 2023."
-    },
-    {
-      "id": "2026-Week-44-12",
-      "title": "From Critical Thinking Disposition to Learning Engagement: The Roles of Motivation, Academic Buoyancy, and Grit in AI-Supported University Learning",
-      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejed.70915?af=R",
+      "id": "2026-Week-45-9",
+      "title": "AI Won't Kill Math But Empty Classrooms Will",
+      "url": "https://www.thealgorithmicbridge.com/p/new-survey-math-students-are-giving",
       "category": "5 — Student Learning & Outcomes",
-      "description": "European study on how critical thinking disposition mediates motivation and engagement in AI-supported university learning — evidence base for WP3 course design arguments. Note: likely VPN required."
+      "description": "New survey data showing declining enrollment as a bigger threat than AI displacement — a counterintuitive empirical argument useful for reframing faculty panic about AI versus deeper structural problems."
     },
     {
-      "id": "2026-Week-44-13",
-      "title": "Modeling the relationships between university students' AI competence, AI ethical awareness, and AI anxiety",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26001499?dgcid=rss_sd_all",
-      "category": "5 — Student Learning & Outcomes",
-      "description": "Quantitative model of how AI competence, ethics awareness, and anxiety interact among university students — useful for designing UU's AI literacy programme and anticipating student resistance. Note: likely VPN required."
+      "id": "2026-Week-45-10",
+      "title": "Exploring the role of generative AI in pre-service English teachers' professional learning: a metaphor analysis",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02619768.2026.2755530?af=R",
+      "category": "4 — Curriculum Design & Transformation",
+      "description": "Metaphor analysis of how teachers conceptualize GenAI in their professional development reveals the hidden mental models that determine whether faculty will integrate it or resist it — practical input for Femke's staff engagement strategy."
     }
   ]
 }
