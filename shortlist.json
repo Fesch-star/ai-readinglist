@@ -1,96 +1,103 @@
 {
-  "generated": "2026-11-29T20:41:52.126698",
+  "generated": "2026-12-18T09:53:40.238771",
   "items": [
     {
-      "id": "2026-Week-48-1",
-      "title": "What Do Students Remember After the Exam?",
-      "url": "https://tawnyameans.substack.com/p/what-do-students-remember-after-the",
+      "id": "2026-Week-51-1",
+      "title": "Teaching Toward Trust and Expertise",
+      "url": "https://tawnyameans.substack.com/p/teaching-toward-trust-and-expertise",
       "category": "1 — Practical Teaching Methods",
-      "description": "Tawnya Means (priority author) on spaced practice and long-term retention in the AI era — directly usable to redesign follow-up activities and exam preparation guidance."
+      "description": "Tawnya Means (priority author) on the small classroom adjustments that make room for genuine learning alongside AI — conversation format, directly actionable."
     },
     {
-      "id": "2026-Week-48-2",
-      "title": "Do Students Learn Best When They Figure It Out on Their Own?",
-      "url": "https://tawnyameans.substack.com/p/do-students-learn-best-when-they",
-      "category": "1 — Practical Teaching Methods",
-      "description": "Tawnya Means (priority author) on when to give hints, ask a question, show a worked example, or explain directly — the teacher's judgment call that AI makes more important, not less."
-    },
-    {
-      "id": "2026-Week-48-3",
-      "title": "How AI Helps Me Multitask Deep Work",
-      "url": "https://thepatrickdempsey.substack.com/p/how-ai-helps-me-multitask-deep-work",
-      "category": "1 — Practical Teaching Methods",
-      "description": "Patrick Dempsey (priority author) reflects on how AI changes the organization of deep work and raises questions about how higher education has structured learning — a prompt for redesigning the student's working day."
-    },
-    {
-      "id": "2026-Week-48-4",
-      "title": "Backwards Design Is Backwards",
-      "url": "https://thepatrickdempsey.substack.com/p/backwards-design-is-backwards",
-      "category": "4 — Curriculum Design & Transformation",
-      "description": "Patrick Dempsey (priority author) shows how to turn a single expert interview into an entire course using AI — a concrete, replicable alternative to backwards design that could reshape how REBO faculty build new modules."
-    },
-    {
-      "id": "2026-Week-48-5",
-      "title": "Turning a Canvas Course into a Personalized Learning Experience",
-      "url": "https://thepatrickdempsey.substack.com/p/turning-a-canvas-course-into-a-personalized",
-      "category": "1 — Practical Teaching Methods",
-      "description": "Patrick Dempsey (priority author) on using AI agents to build a personalized learning experience from existing Canvas course content — practical and directly applicable to UU courses."
-    },
-    {
-      "id": "2026-Week-48-6",
-      "title": "Claude Is Becoming a Workspace",
-      "url": "https://thepatrickdempsey.substack.com/p/claude-is-becoming-a-workspace",
+      "id": "2026-Week-51-2",
+      "title": "Who Gets the Time AI Saves?",
+      "url": "https://tawnyameans.substack.com/p/who-gets-the-time-ai-saves",
       "category": "2 — Policy & Institutional Adoption",
-      "description": "Patrick Dempsey's (priority author) weekly AI-in-education news roundup — worth checking for developments that may affect UU's tool and policy landscape."
+      "description": "Means asks what a college actually commits to when it uses AI to cover an advising vacancy — a governance question directly relevant to Femke's AI Lead role."
     },
     {
-      "id": "2026-Week-48-7",
-      "title": "\"...less about how I don't use it and more about how I'm constantly aware, while I work with AI...\"",
-      "url": "https://aiedusimplified.substack.com/p/less-about-how-i-dont-use-it-and",
+      "id": "2026-Week-51-3",
+      "title": "AI Is the Perfect College Student",
+      "url": "https://thepatrickdempsey.substack.com/p/ai-is-the-perfect-college-student",
+      "category": "2 — Policy & Institutional Adoption",
+      "description": "Patrick Dempsey (priority author) draws on Y Combinator to argue what higher education should actually change — a provocation worth having in the repertoire for rector-level conversations."
+    },
+    {
+      "id": "2026-Week-51-4",
+      "title": "12 ChatGPT and NotebookLM workflows for college teachers, each with a prompt you can paste tonight",
+      "url": "https://howtoteachwithai.substack.com/p/12-chatgpt-and-notebooklm-workflows",
       "category": "1 — Practical Teaching Methods",
-      "description": "Interview with faculty developer and doctoral student Antonia Levy on the lived experience of constant AI awareness while working — a useful framing for faculty-development conversations at UU."
+      "description": "Twelve fully-specified teacher workflows with copy-paste prompts covering syllabus, exams, grading, and discussion — the kind of practical resource to forward to colleagues today."
     },
     {
-      "id": "2026-Week-48-8",
-      "title": "Universities Need to be Bolder",
-      "url": "https://hollisrobbinsanecdotal.substack.com/p/universities-need-to-be-bolder",
-      "category": "7 — Critical Perspectives & Ethics",
-      "description": "Argues that LLMs are optimized for safety and consensus, not discovery — universities that simply integrate LLMs risk training students to avoid intellectual risk; a sharply worded provocation for a rector's-level strategic conversation."
-    },
-    {
-      "id": "2026-Week-48-9",
-      "title": "The Proxies Were Already Broken",
-      "url": "https://purposefulai.substack.com/p/the-proxies-were-already-broken",
+      "id": "2026-Week-51-5",
+      "title": "GPTZero Asked Me to Help Teachers Redesign Assignments for AI. Here Is How I Do It.",
+      "url": "https://theslowai.substack.com/p/redesign-assignments-ai-gptzero-assignment-builder",
       "category": "3 — Assessment & Academic Integrity",
-      "description": "Before asking what AI broke, asks what assignments were actually measuring all along — a reframe that moves faculty conversation from panic to honest curriculum critique."
+      "description": "The Slow AI walks through a live assignment redesign using GPTZero's builder — a rare case of an AI-detection company pivoting toward genuine redesign rather than surveillance."
     },
     {
-      "id": "2026-Week-48-10",
-      "title": "Primary school teachers poorly detect factual errors in AI-generated educational content",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26001633?dgcid=rss_sd_all",
+      "id": "2026-Week-51-6",
+      "title": "From Task Delegation to Deep Collaboration",
+      "url": "https://drphilippahardman.substack.com/p/from-task-delegation-to-deep-collaboration",
+      "category": "1 — Practical Teaching Methods",
+      "description": "Hardman translates new research on AI and cognitive load into concrete learning-design principles for reducing frustration — higher signal-to-noise than most practitioner posts on this topic."
+    },
+    {
+      "id": "2026-Week-51-7",
+      "title": "AI's Historical Present: How We Can Address Cheating with AI",
+      "url": "https://nickpotkalitsky.substack.com/p/ais-historical-present-how-we-can",
+      "category": "3 — Assessment & Academic Integrity",
+      "description": "Potkalitsky uses the Brown University case to argue for a systemic response to AI cheating rather than a policing one — the framing UU's integrity policy work needs."
+    },
+    {
+      "id": "2026-Week-51-8",
+      "title": "Developing Expertise in an AI-Rich Classroom",
+      "url": "https://nickpotkalitsky.substack.com/p/developing-expertise-in-an-ai-rich",
+      "category": "1 — Practical Teaching Methods",
+      "description": "A concrete call for teachers to test a single-lesson expertise-development idea — small enough to pilot and potentially useful for Femke's staff engagement work at REBO."
+    },
+    {
+      "id": "2026-Week-51-9",
+      "title": "Toward University AI Testing Stations",
+      "url": "https://hollisrobbinsanecdotal.substack.com/p/toward-university-ai-testing-stations",
+      "category": "2 — Policy & Institutional Adoption",
+      "description": "Hollis Robbins proposes a concrete infrastructure model for assessment under AI — 'testing stations' that universities should be advocating for now, with a policy leader's framing."
+    },
+    {
+      "id": "2026-Week-51-10",
+      "title": "Universities and the Jagged Edge of AI Knowledge",
+      "url": "https://hollisrobbinsanecdotal.substack.com/p/universities-and-the-jagged-edge",
+      "category": "2 — Policy & Institutional Adoption",
+      "description": "Companion piece extending the testing-station argument to uneven AI capability — directly relevant to building policy that accounts for rapid AI change, worth reading alongside the previous item."
+    },
+    {
+      "id": "2026-Week-51-11",
+      "title": "An ethics of care for the human receivers of AI-mediated work in teacher education",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02619768.2026.2768629?af=R",
       "category": "7 — Critical Perspectives & Ethics",
-      "description": "Empirical finding: teachers cannot reliably catch AI hallucinations in content they might use or assign — directly relevant to the AI literacy argument that critical evaluation skills must be explicitly taught to both students and staff."
+      "description": "Peer-reviewed argument for centring the interests of people who receive AI-mediated work (students, colleagues) rather than those who produce it — a useful counter-frame for ethics discussions."
     },
     {
-      "id": "2026-Week-48-11",
-      "title": "Demystifying AI Literacy Across Developmental Stages: An Integrative Review and the PACES Framework",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2666920X26001554?dgcid=rss_sd_all",
+      "id": "2026-Week-51-12",
+      "title": "New Publication: Teaching AI: An AI Syllabi Collection",
+      "url": "https://aiedusimplified.substack.com/p/new-publication-teaching-ai-an-ai",
       "category": "4 — Curriculum Design & Transformation",
-      "description": "PACES framework for AI literacy across developmental stages — could serve as a reference model for WP3 (AI Literacy & Pedagogy) in the UU programme plan."
+      "description": "An open collection of syllabi for courses explicitly on teaching AI — a shortcut to curriculum design for faculties now being asked to integrate AI literacy."
     },
     {
-      "id": "2026-Week-48-12",
-      "title": "Artificial Intelligence in Higher Music Education: A Systematic Review of Learning Outcomes, Engagement and Acceptance",
-      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejed.70959?af=R",
+      "id": "2026-Week-51-13",
+      "title": "The Dispatch: New Research in Learning Science",
+      "url": "https://carlhendrick.substack.com/p/the-dispatch-new-research-in-learning",
       "category": "5 — Student Learning & Outcomes",
-      "description": "European Journal of Education systematic review of AI in higher education, covering outcomes, engagement, and acceptance across a non-STEM discipline — broadens the evidence base and is citable in a UU programme-level overview."
+      "description": "Carl Hendrick's research roundup includes new findings on AI tutors and student effort — brief enough to scan and useful for grounding claims about AI learning effects in evidence."
     },
     {
-      "id": "2026-Week-48-13",
-      "title": "Vanity metrics but no real gains: the role of generative AI in unsupervised assessments in finance",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/21568235.2026.2764711?af=R",
-      "category": "3 — Assessment & Academic Integrity",
-      "description": "Finance education finding: genAI boosts apparent assignment performance without real learning gains — citable evidence for urgent assessment redesign, with a business-school flavour relevant to REBO."
+      "id": "2026-Week-51-14",
+      "title": "How Is Teachers' AI Literacy Associated With Work Engagement? A Job Demands–Resources Theory Perspective on Sequential Indirect Associations",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejed.70964?af=R",
+      "category": "5 — Student Learning & Outcomes",
+      "description": "Empirical study linking teachers' AI literacy to work engagement via JD-R theory — directly applicable to Femke's challenge of getting reluctant staff to engage with AI without burning out."
     }
   ]
 }
